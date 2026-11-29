@@ -81,7 +81,7 @@ Fourth year, in progress.
 </p>
 
 <p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/b91c1c/evanmunasinghe" alt="Contribution graph" />
+  <img width="100%" src="https://raw.githubusercontent.com/evanmunasinghe/evanmunasinghe/output/activity-graph.svg" alt="Contribution graph" />
 </p>
 
 <p align="center">
