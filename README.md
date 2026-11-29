@@ -81,7 +81,7 @@ Fourth year, in progress.
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=evanmunasinghe&hide_border=true&radius=10&bg_color=0d1117&color=c9d1d9&title_color=58a6ff&line=58a6ff&point=ffffff&area=true&area_color=1f6feb" alt="Contribution graph" />
+  <img width="100%" src="https://ghchart.rshah.org/1f6feb/evanmunasinghe" alt="Contribution graph" />
 </p>
 
 <p align="center">
