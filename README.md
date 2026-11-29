@@ -1,14 +1,14 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=200&section=header&text=Evan%20Munasinghe&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20Founder%20of%20Aureus%20Technologies&descSize=16&descAlignY=56&animation=fadeIn" alt="Evan Munasinghe" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:b91c1c,100:d4af37&height=200&section=header&text=Evan%20Munasinghe&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20Founder%20of%20Aureus%20Technologies&descSize=16&descAlignY=56&animation=fadeIn" alt="Evan Munasinghe" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+business+software+end+to+end;Laravel+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+MERN;Open+to+freelance+and+full-time+roles" alt="Intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=d4af37&center=true&vCenter=true&width=620&lines=Building+business+software+end+to+end;Laravel+%E2%80%A2+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+MERN;Open+to+freelance+and+full-time+roles" alt="Intro" />
 </p>
 
 <p align="center">
-  <a href="https://evanmunasinghe.dev"><img src="https://img.shields.io/badge/Portfolio-evanmunasinghe.dev-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Portfolio" /></a>
-  <a href="https://www.aureustech.online"><img src="https://img.shields.io/badge/Aureus-aureustech.online-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Aureus Technologies" /></a>
-  <a href="https://www.linkedin.com/in/evan-munasinghe-3a8b3a279/"><img src="https://img.shields.io/badge/LinkedIn-Evan%20Munasinghe-1f6feb?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
-  <a href="mailto:esmunasinghe@gmail.com"><img src="https://img.shields.io/badge/Email-esmunasinghe%40gmail.com-1f6feb?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
+  <a href="https://evanmunasinghe.dev"><img src="https://img.shields.io/badge/Portfolio-evanmunasinghe.dev-b91c1c?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Portfolio" /></a>
+  <a href="https://www.aureustech.online"><img src="https://img.shields.io/badge/Aureus-aureustech.online-b91c1c?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Aureus Technologies" /></a>
+  <a href="https://www.linkedin.com/in/evan-munasinghe-3a8b3a279/"><img src="https://img.shields.io/badge/LinkedIn-Evan%20Munasinghe-b91c1c?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
+  <a href="mailto:esmunasinghe@gmail.com"><img src="https://img.shields.io/badge/Email-esmunasinghe%40gmail.com-b91c1c?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
 </p>
 
 <br />
@@ -18,8 +18,8 @@
 I build business software end to end, from database design and APIs to polished frontends: point of sale, accounting, garage management and marketplaces, mostly with Laravel, Next.js and the MERN stack. I'm the founder of **[Aureus Technologies](https://www.aureustech.online)**, a full-stack developer intern at **Virtual System Solutions**, a software engineering apprentice at **Eyeplex Solution**, and a fourth-year Information Technology undergraduate at **SLIIT**.
 
 <p>
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-0d1117?style=flat-square&labelColor=1f6feb" alt="Focus" />
-  <img src="https://img.shields.io/badge/Location-Sri%20Lanka-0d1117?style=flat-square&labelColor=1f6feb" alt="Location" />
+  <img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-0d1117?style=flat-square&labelColor=b91c1c" alt="Focus" />
+  <img src="https://img.shields.io/badge/Location-Sri%20Lanka-0d1117?style=flat-square&labelColor=b91c1c" alt="Location" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Freelance%20%26%20Full--Time-0d1117?style=flat-square&labelColor=2ea043" alt="Status" />
 </p>
 
@@ -72,16 +72,16 @@ Fourth year, in progress.
 ### GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=evanmunasinghe&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_radius=10" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=evanmunasinghe&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_radius=10" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=evanmunasinghe&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=c9d1d9&icon_color=d4af37&border_radius=10" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=evanmunasinghe&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=c9d1d9&border_radius=10" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=evanmunasinghe&hide_border=true&border_radius=10&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=evanmunasinghe&hide_border=true&border_radius=10&background=0d1117&ring=d4af37&fire=d4af37&currStreakLabel=d4af37&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/1f6feb/evanmunasinghe" alt="Contribution graph" />
+  <img width="100%" src="https://ghchart.rshah.org/b91c1c/evanmunasinghe" alt="Contribution graph" />
 </p>
 
 <p align="center">
@@ -91,4 +91,4 @@ Fourth year, in progress.
   </picture>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=110&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:d4af37,50:b91c1c,100:0d1117&height=110&section=footer" alt="" />
