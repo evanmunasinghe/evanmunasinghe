@@ -72,8 +72,8 @@ Fourth year, in progress.
 ### GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=evanmunasinghe&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=c9d1d9&icon_color=d4af37&border_radius=10" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=evanmunasinghe&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=c9d1d9&border_radius=10" alt="Top languages" />
+  <img height="165" src="https://raw.githubusercontent.com/evanmunasinghe/evanmunasinghe/output/stats.svg" alt="GitHub stats" />
+  <img height="165" src="https://raw.githubusercontent.com/evanmunasinghe/evanmunasinghe/output/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
