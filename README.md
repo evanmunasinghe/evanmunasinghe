@@ -83,6 +83,10 @@ Fourth year, in progress.
 </p>
 
 <p align="center">
+  <img src="https://streak-stats.demolab.com?user=evanmunasinghe&hide_border=true&border_radius=10&background=0d1117&ring=d4af37&fire=d4af37&currStreakLabel=d4af37&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub streak" />
+</p>
+
+<p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/evanmunasinghe/evanmunasinghe/output/activity-graph.svg" alt="Contribution graph" />
 </p>
 
