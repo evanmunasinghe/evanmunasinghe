@@ -23,6 +23,12 @@ I build business software end to end, from database design and APIs to polished 
   <img src="https://img.shields.io/badge/Status-Open%20to%20Freelance%20%26%20Full--Time-0d1117?style=flat-square&labelColor=2ea043" alt="Status" />
 </p>
 
+### Currently
+
+- Building API v1 for the Ant ERP system at Virtual System Solutions, and FleeV on top of it
+- Shipping new features for [Invotron](https://www.invotron.store) and [Nimuzon.com](https://nimuzon.com) at Aureus Technologies
+- Finishing my final year of BSc (Hons) in Information Technology at SLIIT
+
 ### Tech Stack
 
 <p align="center">
@@ -74,14 +80,6 @@ Fourth year, in progress.
 <p align="center">
   <img height="165" src="https://raw.githubusercontent.com/evanmunasinghe/evanmunasinghe/output/stats.svg" alt="GitHub stats" />
   <img height="165" src="https://raw.githubusercontent.com/evanmunasinghe/evanmunasinghe/output/top-langs.svg" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=evanmunasinghe&hide_border=true&border_radius=10&background=0d1117&ring=d4af37&fire=d4af37&currStreakLabel=d4af37&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/evanmunasinghe/evanmunasinghe/output/activity-graph.svg" alt="Contribution graph" />
 </p>
 
 <p align="center">
