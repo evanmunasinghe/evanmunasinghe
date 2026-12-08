@@ -16,6 +16,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Require STATS_TOKEN
+        run: test -n "${{ secrets.STATS_TOKEN }}" || { echo "::error::STATS_TOKEN secret is not set"; exit 1; }
+
       - name: Generate activity graph
         run: python3 .github/scripts/activity_graph.py ${{ github.repository_owner }} dist/activity-graph.svg
         env:
