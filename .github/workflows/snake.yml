@@ -1,4 +1,4 @@
-name: Generate profile cards and contribution snake
+name: Generate profile cards, activity graph and contribution snake
 
 on:
   schedule:
@@ -18,6 +18,11 @@ jobs:
 
       - name: Require STATS_TOKEN
         run: test -n "${{ secrets.STATS_TOKEN }}" || { echo "::error::STATS_TOKEN secret is not set"; exit 1; }
+
+      - name: Generate activity graph
+        run: python3 .github/scripts/activity_graph.py ${{ github.repository_owner }} dist/activity-graph.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: readme-tools/github-readme-stats-action@v1
         with:

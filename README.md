@@ -83,6 +83,10 @@ Fourth year, in progress.
 </p>
 
 <p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/evanmunasinghe/evanmunasinghe/output/activity-graph.svg" alt="Contribution graph" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/evanmunasinghe/evanmunasinghe/output/github-snake-dark.svg" />
     <img width="100%" src="https://raw.githubusercontent.com/evanmunasinghe/evanmunasinghe/output/github-snake.svg" alt="Contribution snake" />
