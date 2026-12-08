@@ -27,7 +27,7 @@ jobs:
       - uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=c9d1d9&icon_color=d4af37&border_radius=10
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=c9d1d9&icon_color=d4af37&border_radius=10
           path: dist/stats.svg
           token: ${{ secrets.STATS_TOKEN }}
 
@@ -36,6 +36,27 @@ jobs:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide=blade,css,html,scss&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=c9d1d9&border_radius=10
           path: dist/top-langs.svg
+          token: ${{ secrets.STATS_TOKEN }}
+
+      - uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Nexus-ERP-System&show_owner=false&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=c9d1d9&icon_color=d4af37&border_radius=10
+          path: dist/pin-Nexus-ERP-System.svg
+          token: ${{ secrets.STATS_TOKEN }}
+
+      - uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Smart-Campus-Operations-Hub&show_owner=false&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=c9d1d9&icon_color=d4af37&border_radius=10
+          path: dist/pin-Smart-Campus-Operations-Hub.svg
+          token: ${{ secrets.STATS_TOKEN }}
+
+      - uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=EventHUB-SLIIT&show_owner=false&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=c9d1d9&icon_color=d4af37&border_radius=10
+          path: dist/pin-EventHUB-SLIIT.svg
           token: ${{ secrets.STATS_TOKEN }}
 
       - uses: Platane/snk@v3

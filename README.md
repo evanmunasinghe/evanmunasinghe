@@ -75,6 +75,12 @@ Fourth year, in progress.
 | **[Online Order System](https://github.com/evanmunasinghe/Online-Order-System)** | Product and order management system with server-side processing and JDBC persistence. | ![Java](https://img.shields.io/badge/-Java-0d1117?style=flat-square&logo=openjdk) ![MySQL](https://img.shields.io/badge/-MySQL-0d1117?style=flat-square&logo=mysql) |
 | **[Transliteration Test Suite](https://github.com/evanmunasinghe/Playwright-Project-IT23424982)** | Automated end-to-end tests evaluating Singlish-to-Sinhala transliteration accuracy. | ![Playwright](https://img.shields.io/badge/-Playwright-0d1117?style=flat-square&logo=playwright) |
 
+<p align="center">
+  <a href="https://github.com/evanmunasinghe/Nexus-ERP-System"><img src="https://raw.githubusercontent.com/evanmunasinghe/evanmunasinghe/output/pin-Nexus-ERP-System.svg" alt="Nexus-ERP-System" /></a>
+  <a href="https://github.com/evanmunasinghe/Smart-Campus-Operations-Hub"><img src="https://raw.githubusercontent.com/evanmunasinghe/evanmunasinghe/output/pin-Smart-Campus-Operations-Hub.svg" alt="Smart-Campus-Operations-Hub" /></a>
+  <a href="https://github.com/evanmunasinghe/EventHUB-SLIIT"><img src="https://raw.githubusercontent.com/evanmunasinghe/evanmunasinghe/output/pin-EventHUB-SLIIT.svg" alt="EventHUB-SLIIT" /></a>
+</p>
+
 ### GitHub Analytics
 
 <p align="center">
